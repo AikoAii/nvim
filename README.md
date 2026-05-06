@@ -106,7 +106,13 @@ Plugins and tools will install automatically.
 
 ## 📸 Preview
 
-Add screenshots here.
+<p align="left">
+  <img src="assets/dashboard.png" width="500">
+</p>
+
+<p align="left">
+  <img src="assets/code.png" width="500">
+</p>
 
 ## 📄 License
 
